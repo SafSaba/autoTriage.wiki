@@ -22,3 +22,4 @@
 ### Enterprise Backlog
 * [Azure DevOps Boards](https://dev.azure.com/isafwan/AutoTriage)
 * [GitHub Repository](https://github.com/SafSaba/autoTriage)
+* [GitHub Project Board](https://github.com/users/SafSaba/projects/6)
